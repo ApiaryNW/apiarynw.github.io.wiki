@@ -1,1 +1,1 @@
-Welcome to the apiarynw.github.io wiki!
+Welcome to the apiary.wiki!
